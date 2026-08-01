@@ -50,9 +50,8 @@ struct JSONFormatter: Formatter {
             ]
 
             if !item.tags.isEmpty {
-                var tags: [String: Any] = [:]
-                for tag in item.tags {
-                    tags[tag.name] = tag.value ?? NSNull()
+                let tags: [[String: Any]] = item.tags.map { tag in
+                    ["name": tag.name, "value": tag.value ?? NSNull()]
                 }
                 dict["tags"] = tags
             }
