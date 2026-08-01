@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-argument-parser.git",
       "state" : {
-        "revision" : "cdd0ef3755280949551dc26dee5de9ddeda89f54",
-        "version" : "1.6.2"
+        "revision" : "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+        "version" : "1.8.2"
       }
     },
     {
@@ -16,7 +16,7 @@
       "location" : "https://github.com/deverman/TaskPaper.git",
       "state" : {
         "branch" : "claude/modernize-taskpaper-swift6-015gYZ1n8MMchqup6kJYH8mN",
-        "revision" : "1125630dd565359d29bfd8b869762b3d91ef854b"
+        "revision" : "a054f4e1e2fc0073482b2974c1928210786aac46"
       }
     }
   ],
